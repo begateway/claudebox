@@ -19,6 +19,7 @@ readonly SCRIPT_COMMANDS=(shell create slot slots revoke profiles projects profi
 #   script_command: Single command for ClaudeBox to execute
 #   pass_through: Array of args to pass to Claude in container
 # Note: Each argument goes into exactly ONE bucket - no duplication
+set +u
 parse_cli_args() {
     local all_args=("$@")
     

@@ -391,8 +391,9 @@ run_claudebox_container() {
         -e "CLAUDEBOX_WRAP_TMUX=${CLAUDEBOX_WRAP_TMUX:-false}"
         -e "CLAUDEBOX_PANE_NAME=${CLAUDEBOX_PANE_NAME:-}"
         -e "CLAUDEBOX_TMUX_PANE=${CLAUDEBOX_TMUX_PANE:-}"
-        --cap-add NET_ADMIN
-        --cap-add NET_RAW
+#        --cap-add NET_ADMIN
+#        --cap-add NET_RAW
+        --network container:gluetun
         "$IMAGE_NAME"
     )
     
